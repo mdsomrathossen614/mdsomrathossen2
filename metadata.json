@@ -1,0 +1,8 @@
+{
+  "name": "SocialStream Admin & User Hub",
+  "description": "A dynamic social-feed style platform with a secret admin panel for content management and site customization.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
